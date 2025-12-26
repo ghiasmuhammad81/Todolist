@@ -37,7 +37,11 @@ function renderTodos() {
       updateBtn.disabled = false;
     });
 
-    
+    deleteBtn.addEventListener("click", function () {
+      todos.splice(index, 1);
+      saveTodos();
+      renderTodos();
+    });
 
     li.appendChild(text);
     li.appendChild(editBtn);
